@@ -1,0 +1,16 @@
+UMA CARTA PARA VOCÊ — GUIA RÁPIDO
+
+1. Abra index.html no navegador para ver o site.
+2. Edite script.js: no início do arquivo, troque from, to, startDate, letter e memories.
+   Use a data no formato AAAA-MM-DD (ex.: 2023-06-18).
+3. Coloque suas fotos em assets e atualize os caminhos image dos itens memories.
+   As imagens de demonstração em SVG podem ser substituídas por JPG, PNG ou WebP.
+4. Para música, coloque um MP3 seu em assets/sua-musica.mp3. A música só toca depois do clique, conforme as regras dos navegadores.
+
+PUBLICAR NO GITHUB PAGES
+1. Crie um repositório no GitHub e envie todos os arquivos desta pasta para a raiz do repositório.
+2. No GitHub, abra Settings > Pages.
+3. Em Build and deployment, escolha Deploy from a branch, selecione a branch main e a pasta /(root), e salve.
+4. Aguarde a publicação e use o endereço mostrado na seção Pages.
+
+O site não precisa de instalação ou compilação. As fontes do Google Fonts são opcionais; se estiver sem internet, fontes locais de reserva serão usadas. As fotos ilustrativas são originais em SVG e podem ser trocadas pelas suas.
